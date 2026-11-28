@@ -6,7 +6,7 @@
 # Salut, moi c'est Thomas 👋
 
 <a href="https://github.com/ThomasRibz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=Ing%C3%A9nieur+Full+Stack+%40+eXalt+IT+%F0%9F%92%BB;Booster+%C2%B7+Talent+Acquisition+%C2%B7+Mentorat;Cr%C3%A9ateur+de+FDP+%28oui%2C+vraiment%29+%F0%9F%99%83;eXalt+IT+recrute+%3A+je+te+coopte+%21+%F0%9F%A4%9D" alt="Texte animé" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=Ing%C3%A9nieur+Full+Stack+%40+eXalt+IT+%F0%9F%92%BB;Booster+%C2%B7+Talent+Acquisition+%C2%B7+Mentorat;Cr%C3%A9ateur+de+%C2%AB+Suis-je+un+FDP+ou+pas+%3F+%C2%BB+%F0%9F%99%83;eXalt+IT+recrute+%3A+je+te+coopte+%21+%F0%9F%A4%9D" alt="Texte animé" />
 </a>
 
 <br/><br/>
