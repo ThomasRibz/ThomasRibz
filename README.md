@@ -22,9 +22,18 @@
 ### 🚧 En ce moment je bosse sur…
 
 - 🙃 **[FDP](https://fdpoupas.fr)** : le meilleur moyen de savoir si t'es un FDP, c'est de cliquer !! 👉 [fdpoupas.fr](https://fdpoupas.fr)
+- 🔧 **Do It Now!** : des rappels d'entretien de la maison, pour ne plus découvrir trop tard qu'il fallait détartrer
+- ✅ **I did it** : le journal partagé des actions faites dans un foyer (fini le « c'est toujours moi qui sors les poubelles », maintenant il y a des preuves)
 - 💻 **eXalt IT** : Ingénieur Full Stack, Booster, Responsable Talent Acquisition et Responsable Mentorat
 - 🧑‍🏫 J'accompagne les nouveaux dans leur montée en compétences (et je leur explique pourquoi `git push --force` sur `main`, non.)
 - 🗓️ *Dernière mise à jour : novembre 2026*
+
+---
+
+### 🌐 Mes sites
+
+- 🙃 **[fdpoupas.fr](https://fdpoupas.fr)** : pose la question à la boule, verdict 100 % aléatoire et 0 % scientifique
+- 💆 **[lymphea-massage.fr](https://lymphea-massage.fr)** : le site d'un institut de madérothérapie et drainage lymphatique, près de Montargis
 
 ---
 
