@@ -21,7 +21,6 @@
 
 ### 🚧 En ce moment je bosse sur…
 
-- 🙃 **[FDP](https://fdpoupas.fr)** : le meilleur moyen de savoir si t'es un FDP, c'est de cliquer !! 👉 [fdpoupas.fr](https://fdpoupas.fr)
 - 🔧 **Do It Now!** : des rappels d'entretien de la maison, pour ne plus découvrir trop tard qu'il fallait détartrer
 - ✅ **I did it** : le journal partagé des actions faites dans un foyer (fini le « c'est toujours moi qui sors les poubelles », maintenant il y a des preuves)
 - 💻 **eXalt IT** : Ingénieur Full Stack, Booster, Responsable Talent Acquisition et Responsable Mentorat
