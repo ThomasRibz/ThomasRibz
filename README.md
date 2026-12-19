@@ -26,7 +26,7 @@
 - ✅ **I did it** : le journal partagé des actions faites dans un foyer (fini le « c'est toujours moi qui sors les poubelles », maintenant il y a des preuves)
 - 💻 **eXalt IT** : Ingénieur Full Stack, Booster, Responsable Talent Acquisition et Responsable Mentorat
 - 🧑‍🏫 J'accompagne les nouveaux dans leur montée en compétences (et je leur explique pourquoi `git push --force` sur `main`, non.)
-- 🗓️ *Dernière mise à jour : novembre 2026*
+- 🗓️ *Dernière mise à jour : décembre 2026*
 
 ---
 
