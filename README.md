@@ -21,7 +21,7 @@
 
 ### 🚧 En ce moment je bosse sur…
 
-- 🔧 **Do It Now!** : des rappels d'entretien de la maison, pour ne plus découvrir trop tard qu'il fallait détartrer
+- 🔧 **Le Pense-Bête** : des rappels d'entretien de la maison, pour ne plus découvrir trop tard qu'il fallait détartrer
 - ✅ **I did it** : le journal partagé des actions faites dans un foyer (fini le « c'est toujours moi qui sors les poubelles », maintenant il y a des preuves)
 - 💻 **eXalt IT** : Ingénieur Full Stack, Booster, Responsable Talent Acquisition et Responsable Mentorat
 - 🧑‍🏫 J'accompagne les nouveaux dans leur montée en compétences (et je leur explique pourquoi `git push --force` sur `main`, non.)
